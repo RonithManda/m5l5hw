@@ -1,0 +1,20 @@
+class BMW:
+    def fuel_type(self):
+        print("BMW uses Petrol, Electrcity or Diesel")
+    def max_speed(self):
+        print("BMW max speed is around 250 km/h")
+
+class Ferrari:
+    def fuel_type(self):
+        print("Ferrari uses Petrol or Electricity")
+
+    def max_speed(self):
+        print("Ferrari max speed is around 340 km/h")
+        
+bmw_car = BMW()
+ferrari_car = Ferrari()
+
+for car in (bmw_car, ferrari_car):
+    car.fuel_type()
+    car.max_speed()
+    print("-" * 20)
